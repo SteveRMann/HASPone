@@ -56,8 +56,9 @@ ISE, ARISING FROM,
 ////////////////////////////////////////////////////////////////////////////////////////////////////
 // These defaults may be overwritten with values saved by the web interface
 char haspNode[16] = "lab";
-char wifiSSID[32] = "Kaywinnet";
-char wifiPass[64] = "806194edb8";
+#include "secrets.h"   // WIFI_SSID / WIFI_PASS - not in git, see secrets.example.h
+char wifiSSID[32] = WIFI_SSID;
+char wifiPass[64] = WIFI_PASS;
 char mqttServer[128] = "192.168.1.124";
 char mqttPort[6] = "1883";
 char mqttUser[128] = "";
