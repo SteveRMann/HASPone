@@ -1,2 +1,5 @@
 # Ignore VSCode files
 **/.vscode/
+
+# Private WiFi credentials - do not publish
+**/secrets.h
